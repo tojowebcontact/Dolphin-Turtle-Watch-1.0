@@ -1,0 +1,6 @@
+{
+  "name": "Dolphin & Turtle Watch",
+  "description": "Excursions privées en bateau à Grand Baie : dauphins, snorkeling, tortues et plages paradisiaques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
